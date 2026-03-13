@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple voting app</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    
+    <div class="container">
+        <h1> quick poll</h1>
+
+        <p class="question">do you like javascript?</p>
+
+        <div class="voting-buttons">
+            <button class="yes-btn" onclick="vote('yes')">Yes</button>
+            <button class="no-btn" onclick="vote('no')">No</button>
+            <button class="maybe-btn" onclick="vote('maybe')">Maybe</button>
+        </div>
+
+        <div class="results" id="results">
+            <h2>Results</h2>
+            <p class="no-votes">no votes yet. Cast your vote</p>
+        </div>
+
+        <div class="Vote-list" id="voteList">
+            <h2>vote history</h2>
+            <div id="voteItems"></div>
+        </div>
+        
+        <button class="reset-btn" onclick="resetVotes()">reset votes</button>
+
+    </div>
+
+</body>
+</html>
